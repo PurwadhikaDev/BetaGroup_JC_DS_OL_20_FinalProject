@@ -126,6 +126,9 @@ Overbooking level
 
 Hubungan dengan OTA
 
+Link Tableau : https://public.tableau.com/app/profile/syahida.salsabila/viz/InsightPembatalanReservasiHoteluntukStrategiMitigasi-KelompokBetaFinalProjectJCDSOL-202/Dashboard1?publish=yes
+
+
 ⚠️ Limitasi
 
 Data hanya mencakup Portugal (2015–2017).
